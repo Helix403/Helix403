@@ -1,16 +1,14 @@
-## Hi there 👋
+# Greetings, I'm Helix403
 
-<!--
-**Helix403/Helix403** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer · Julia
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a frontend engineer. One more refactor. Based in Ann Arbor USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Exploring Python; Building a notes app; Learning Java and PHP.
+
+**What do you work with?**
+`Dart` · `TypeScript, React & Node.js` · `Python & PyTorch` · `Python & Django` · `C++` · `SQL & PostgreSQL`.
+
+_Thanks for stopping by!_
